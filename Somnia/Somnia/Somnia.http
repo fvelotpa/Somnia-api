@@ -1,0 +1,6 @@
+@Somnia_HostAddress = http://localhost:5230
+
+GET {{Somnia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
